@@ -73,8 +73,9 @@ See [`CITATION.cff`](./CITATION.cff).
   author    = {{PicReady Research}},
   year      = {2026},
   version   = {1.0.0},
+  doi       = {10.5281/zenodo.24742732},
   license   = {CC-BY-4.0},
-  url       = {https://picready.net/shopify-image-optimizer}
+  url       = {https://doi.org/10.5281/zenodo.24742732}
 }
 ```
 

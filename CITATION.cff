@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this dataset in research, documentation, or web tooling, please cite it as below."
 title: "2026 E-Commerce & Social Platform Image Specification and WebP/JPEG Compression Benchmark Dataset"
 version: "1.0.0"
+doi: "10.5281/zenodo.24742732"
 date-released: "2026-12-02"
 license: "CC-BY-4.0"
 url: "https://picready.net/shopify-image-optimizer"
