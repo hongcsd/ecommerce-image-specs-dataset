@@ -1,0 +1,521 @@
+[
+  {
+    "platform": "Shopify",
+    "placement": "Product Photo (Square)",
+    "category": "ecommerce",
+    "recommended_width_px": 2048,
+    "recommended_height_px": 2048,
+    "aspect_ratio": "1:1",
+    "min_width_px": 800,
+    "min_height_px": 800,
+    "max_width_px": 4472,
+    "max_height_px": 4472,
+    "max_file_size_mb": 20,
+    "target_web_kb": 200,
+    "supported_formats": [
+      "WebP",
+      "JPEG",
+      "PNG",
+      "HEIC"
+    ],
+    "official_doc_url": "https://help.shopify.com/en/manual/online-store/images/theme-images",
+    "verified_date": "2026-12-02"
+  },
+  {
+    "platform": "Shopify",
+    "placement": "Product Photo (Portrait 4:5)",
+    "category": "ecommerce",
+    "recommended_width_px": 1600,
+    "recommended_height_px": 2000,
+    "aspect_ratio": "4:5",
+    "min_width_px": 800,
+    "min_height_px": 1000,
+    "max_width_px": 4472,
+    "max_height_px": 4472,
+    "max_file_size_mb": 20,
+    "target_web_kb": 200,
+    "supported_formats": [
+      "WebP",
+      "JPEG",
+      "PNG"
+    ],
+    "official_doc_url": "https://help.shopify.com/en/manual/online-store/images/theme-images",
+    "verified_date": "2026-12-02"
+  },
+  {
+    "platform": "Shopify",
+    "placement": "Collection Banner",
+    "category": "ecommerce",
+    "recommended_width_px": 1600,
+    "recommended_height_px": 900,
+    "aspect_ratio": "16:9",
+    "min_width_px": 1024,
+    "min_height_px": 576,
+    "max_width_px": 4472,
+    "max_height_px": 4472,
+    "max_file_size_mb": 20,
+    "target_web_kb": 250,
+    "supported_formats": [
+      "WebP",
+      "JPEG",
+      "PNG"
+    ],
+    "official_doc_url": "https://help.shopify.com/en/manual/online-store/images/theme-images",
+    "verified_date": "2026-12-02"
+  },
+  {
+    "platform": "Shopify",
+    "placement": "Homepage Slideshow",
+    "category": "ecommerce",
+    "recommended_width_px": 2000,
+    "recommended_height_px": 800,
+    "aspect_ratio": "5:2",
+    "min_width_px": 1200,
+    "min_height_px": 480,
+    "max_width_px": 4472,
+    "max_height_px": 4472,
+    "max_file_size_mb": 20,
+    "target_web_kb": 300,
+    "supported_formats": [
+      "WebP",
+      "JPEG",
+      "PNG"
+    ],
+    "official_doc_url": "https://help.shopify.com/en/manual/online-store/images/theme-images",
+    "verified_date": "2026-12-02"
+  },
+  {
+    "platform": "Shopify",
+    "placement": "Blog Featured Image",
+    "category": "ecommerce",
+    "recommended_width_px": 1920,
+    "recommended_height_px": 1080,
+    "aspect_ratio": "16:9",
+    "min_width_px": 1200,
+    "min_height_px": 675,
+    "max_width_px": 4472,
+    "max_height_px": 4472,
+    "max_file_size_mb": 20,
+    "target_web_kb": 200,
+    "supported_formats": [
+      "WebP",
+      "JPEG",
+      "PNG"
+    ],
+    "official_doc_url": "https://help.shopify.com/en/manual/online-store/images/theme-images",
+    "verified_date": "2026-12-02"
+  },
+  {
+    "platform": "Amazon",
+    "placement": "Main Product Image (Zoom Ready)",
+    "category": "ecommerce",
+    "recommended_width_px": 2000,
+    "recommended_height_px": 2000,
+    "aspect_ratio": "1:1",
+    "min_width_px": 1000,
+    "min_height_px": 1000,
+    "max_width_px": 10000,
+    "max_height_px": 10000,
+    "max_file_size_mb": 10,
+    "target_web_kb": 300,
+    "supported_formats": [
+      "JPEG",
+      "PNG",
+      "TIFF",
+      "GIF"
+    ],
+    "official_doc_url": "https://sellercentral.amazon.com/help/hub/reference/external/G1881",
+    "verified_date": "2026-12-02"
+  },
+  {
+    "platform": "Amazon",
+    "placement": "A+ Content Banner",
+    "category": "ecommerce",
+    "recommended_width_px": 970,
+    "recommended_height_px": 600,
+    "aspect_ratio": "97:60",
+    "min_width_px": 970,
+    "min_height_px": 600,
+    "max_width_px": 970,
+    "max_height_px": 600,
+    "max_file_size_mb": 2,
+    "target_web_kb": 200,
+    "supported_formats": [
+      "JPEG",
+      "PNG"
+    ],
+    "official_doc_url": "https://sellercentral.amazon.com/help/hub/reference/external/G1881",
+    "verified_date": "2026-12-02"
+  },
+  {
+    "platform": "Etsy",
+    "placement": "Listing Photo (4:3 Landscape)",
+    "category": "ecommerce",
+    "recommended_width_px": 2000,
+    "recommended_height_px": 1500,
+    "aspect_ratio": "4:3",
+    "min_width_px": 2000,
+    "min_height_px": 1500,
+    "max_width_px": 3000,
+    "max_height_px": 3000,
+    "max_file_size_mb": 1,
+    "target_web_kb": 250,
+    "supported_formats": [
+      "JPEG",
+      "PNG",
+      "GIF"
+    ],
+    "official_doc_url": "https://help.etsy.com/hc/en-us/articles/115015663347-Requirements-and-Best-Practices-for-Images-in-Your-Etsy-Shop",
+    "verified_date": "2026-12-02"
+  },
+  {
+    "platform": "Etsy",
+    "placement": "Shop Banner (Big)",
+    "category": "ecommerce",
+    "recommended_width_px": 3360,
+    "recommended_height_px": 840,
+    "aspect_ratio": "4:1",
+    "min_width_px": 1200,
+    "min_height_px": 300,
+    "max_width_px": 3360,
+    "max_height_px": 840,
+    "max_file_size_mb": 2,
+    "target_web_kb": 300,
+    "supported_formats": [
+      "JPEG",
+      "PNG",
+      "GIF"
+    ],
+    "official_doc_url": "https://help.etsy.com/hc/en-us/articles/115015663347-Requirements-and-Best-Practices-for-Images-in-Your-Etsy-Shop",
+    "verified_date": "2026-12-02"
+  },
+  {
+    "platform": "eBay",
+    "placement": "Product Listing Photo",
+    "category": "ecommerce",
+    "recommended_width_px": 1600,
+    "recommended_height_px": 1600,
+    "aspect_ratio": "1:1",
+    "min_width_px": 500,
+    "min_height_px": 500,
+    "max_width_px": 9000,
+    "max_height_px": 9000,
+    "max_file_size_mb": 12,
+    "target_web_kb": 250,
+    "supported_formats": [
+      "JPEG",
+      "PNG",
+      "WebP",
+      "TIFF"
+    ],
+    "official_doc_url": "https://www.ebay.com/help/selling/listings/adding-pictures-listings?id=4148",
+    "verified_date": "2026-12-02"
+  },
+  {
+    "platform": "WooCommerce",
+    "placement": "Single Product Image",
+    "category": "ecommerce",
+    "recommended_width_px": 1200,
+    "recommended_height_px": 1200,
+    "aspect_ratio": "1:1",
+    "min_width_px": 800,
+    "min_height_px": 800,
+    "max_width_px": 2048,
+    "max_height_px": 2048,
+    "max_file_size_mb": 5,
+    "target_web_kb": 180,
+    "supported_formats": [
+      "WebP",
+      "JPEG",
+      "PNG"
+    ],
+    "official_doc_url": "https://woocommerce.com/document/image-sizes-theme-developers/",
+    "verified_date": "2026-12-02"
+  },
+  {
+    "platform": "Instagram",
+    "placement": "Feed Portrait Post (4:5)",
+    "category": "social",
+    "recommended_width_px": 1080,
+    "recommended_height_px": 1350,
+    "aspect_ratio": "4:5",
+    "min_width_px": 320,
+    "min_height_px": 400,
+    "max_width_px": 1440,
+    "max_height_px": 1800,
+    "max_file_size_mb": 8,
+    "target_web_kb": 250,
+    "supported_formats": [
+      "JPEG",
+      "PNG"
+    ],
+    "official_doc_url": "https://help.instagram.com/1631821640426723",
+    "verified_date": "2026-12-02"
+  },
+  {
+    "platform": "Instagram",
+    "placement": "Feed Square Post (1:1)",
+    "category": "social",
+    "recommended_width_px": 1080,
+    "recommended_height_px": 1080,
+    "aspect_ratio": "1:1",
+    "min_width_px": 320,
+    "min_height_px": 320,
+    "max_width_px": 1440,
+    "max_height_px": 1440,
+    "max_file_size_mb": 8,
+    "target_web_kb": 200,
+    "supported_formats": [
+      "JPEG",
+      "PNG"
+    ],
+    "official_doc_url": "https://help.instagram.com/1631821640426723",
+    "verified_date": "2026-12-02"
+  },
+  {
+    "platform": "Instagram",
+    "placement": "Stories & Reels Cover (9:16)",
+    "category": "social",
+    "recommended_width_px": 1080,
+    "recommended_height_px": 1920,
+    "aspect_ratio": "9:16",
+    "min_width_px": 540,
+    "min_height_px": 960,
+    "max_width_px": 1080,
+    "max_height_px": 1920,
+    "max_file_size_mb": 8,
+    "target_web_kb": 250,
+    "supported_formats": [
+      "JPEG",
+      "PNG"
+    ],
+    "official_doc_url": "https://help.instagram.com/1631821640426723",
+    "verified_date": "2026-12-02"
+  },
+  {
+    "platform": "YouTube",
+    "placement": "Video Thumbnail (16:9)",
+    "category": "social",
+    "recommended_width_px": 1280,
+    "recommended_height_px": 720,
+    "aspect_ratio": "16:9",
+    "min_width_px": 640,
+    "min_height_px": 360,
+    "max_width_px": 1920,
+    "max_height_px": 1080,
+    "max_file_size_mb": 2,
+    "target_web_kb": 200,
+    "supported_formats": [
+      "JPEG",
+      "PNG",
+      "GIF"
+    ],
+    "official_doc_url": "https://support.google.com/youtube/answer/72431",
+    "verified_date": "2026-12-02"
+  },
+  {
+    "platform": "YouTube",
+    "placement": "Channel Banner (TV Safe)",
+    "category": "social",
+    "recommended_width_px": 2560,
+    "recommended_height_px": 1440,
+    "aspect_ratio": "16:9",
+    "min_width_px": 2048,
+    "min_height_px": 1152,
+    "max_width_px": 2560,
+    "max_height_px": 1440,
+    "max_file_size_mb": 6,
+    "target_web_kb": 350,
+    "supported_formats": [
+      "JPEG",
+      "PNG"
+    ],
+    "official_doc_url": "https://support.google.com/youtube/answer/2972003",
+    "verified_date": "2026-12-02"
+  },
+  {
+    "platform": "Pinterest",
+    "placement": "Standard Pin (2:3)",
+    "category": "social",
+    "recommended_width_px": 1000,
+    "recommended_height_px": 1500,
+    "aspect_ratio": "2:3",
+    "min_width_px": 600,
+    "min_height_px": 900,
+    "max_width_px": 2000,
+    "max_height_px": 3000,
+    "max_file_size_mb": 20,
+    "target_web_kb": 250,
+    "supported_formats": [
+      "PNG",
+      "JPEG",
+      "WebP"
+    ],
+    "official_doc_url": "https://help.pinterest.com/en/business/article/pinterest-product-specs",
+    "verified_date": "2026-12-02"
+  },
+  {
+    "platform": "Pinterest",
+    "placement": "Square Pin (1:1)",
+    "category": "social",
+    "recommended_width_px": 1000,
+    "recommended_height_px": 1000,
+    "aspect_ratio": "1:1",
+    "min_width_px": 600,
+    "min_height_px": 600,
+    "max_width_px": 2000,
+    "max_height_px": 2000,
+    "max_file_size_mb": 20,
+    "target_web_kb": 200,
+    "supported_formats": [
+      "PNG",
+      "JPEG",
+      "WebP"
+    ],
+    "official_doc_url": "https://help.pinterest.com/en/business/article/pinterest-product-specs",
+    "verified_date": "2026-12-02"
+  },
+  {
+    "platform": "TikTok",
+    "placement": "Photo Carousel / Cover (9:16)",
+    "category": "social",
+    "recommended_width_px": 1080,
+    "recommended_height_px": 1920,
+    "aspect_ratio": "9:16",
+    "min_width_px": 720,
+    "min_height_px": 1280,
+    "max_width_px": 1080,
+    "max_height_px": 1920,
+    "max_file_size_mb": 10,
+    "target_web_kb": 250,
+    "supported_formats": [
+      "JPEG",
+      "PNG",
+      "WebP"
+    ],
+    "official_doc_url": "https://ads.tiktok.com/help/article/image-ad-specifications",
+    "verified_date": "2026-12-02"
+  },
+  {
+    "platform": "X (Twitter)",
+    "placement": "In-Stream Single Image (16:9)",
+    "category": "social",
+    "recommended_width_px": 1600,
+    "recommended_height_px": 900,
+    "aspect_ratio": "16:9",
+    "min_width_px": 600,
+    "min_height_px": 335,
+    "max_width_px": 4096,
+    "max_height_px": 4096,
+    "max_file_size_mb": 5,
+    "target_web_kb": 250,
+    "supported_formats": [
+      "JPEG",
+      "PNG",
+      "WebP"
+    ],
+    "official_doc_url": "https://developer.x.com/en/docs/x-for-websites/cards/overview/summary-card-with-large-image",
+    "verified_date": "2026-12-02"
+  },
+  {
+    "platform": "LinkedIn",
+    "placement": "Shared Link / Feed Landscape",
+    "category": "social",
+    "recommended_width_px": 1200,
+    "recommended_height_px": 627,
+    "aspect_ratio": "1.91:1",
+    "min_width_px": 1200,
+    "min_height_px": 627,
+    "max_width_px": 4096,
+    "max_height_px": 4096,
+    "max_file_size_mb": 5,
+    "target_web_kb": 200,
+    "supported_formats": [
+      "JPEG",
+      "PNG"
+    ],
+    "official_doc_url": "https://www.linkedin.com/help/linkedin/answer/a521928",
+    "verified_date": "2026-12-02"
+  },
+  {
+    "platform": "LinkedIn",
+    "placement": "Company Banner",
+    "category": "social",
+    "recommended_width_px": 1128,
+    "recommended_height_px": 191,
+    "aspect_ratio": "5.9:1",
+    "min_width_px": 1128,
+    "min_height_px": 191,
+    "max_width_px": 4096,
+    "max_height_px": 1024,
+    "max_file_size_mb": 4,
+    "target_web_kb": 180,
+    "supported_formats": [
+      "JPEG",
+      "PNG"
+    ],
+    "official_doc_url": "https://www.linkedin.com/help/linkedin/answer/a521928",
+    "verified_date": "2026-12-02"
+  },
+  {
+    "platform": "Facebook",
+    "placement": "Shared Link / Open Graph",
+    "category": "social",
+    "recommended_width_px": 1200,
+    "recommended_height_px": 630,
+    "aspect_ratio": "1.91:1",
+    "min_width_px": 600,
+    "min_height_px": 315,
+    "max_width_px": 2400,
+    "max_height_px": 1260,
+    "max_file_size_mb": 8,
+    "target_web_kb": 200,
+    "supported_formats": [
+      "JPEG",
+      "PNG"
+    ],
+    "official_doc_url": "https://developers.facebook.com/docs/sharing/webmasters/images/",
+    "verified_date": "2026-12-02"
+  },
+  {
+    "platform": "Facebook",
+    "placement": "Square Feed Image",
+    "category": "social",
+    "recommended_width_px": 1080,
+    "recommended_height_px": 1080,
+    "aspect_ratio": "1:1",
+    "min_width_px": 600,
+    "min_height_px": 600,
+    "max_width_px": 2048,
+    "max_height_px": 2048,
+    "max_file_size_mb": 8,
+    "target_web_kb": 200,
+    "supported_formats": [
+      "JPEG",
+      "PNG"
+    ],
+    "official_doc_url": "https://www.facebook.com/business/help/103816146375741",
+    "verified_date": "2026-12-02"
+  },
+  {
+    "platform": "Open Graph",
+    "placement": "Universal Social Share Card",
+    "category": "web",
+    "recommended_width_px": 1200,
+    "recommended_height_px": 630,
+    "aspect_ratio": "1.91:1",
+    "min_width_px": 600,
+    "min_height_px": 315,
+    "max_width_px": 2400,
+    "max_height_px": 1260,
+    "max_file_size_mb": 5,
+    "target_web_kb": 180,
+    "supported_formats": [
+      "JPEG",
+      "PNG",
+      "WebP"
+    ],
+    "official_doc_url": "https://ogp.me/",
+    "verified_date": "2026-12-02"
+  }
+]

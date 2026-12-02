@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this dataset in research, documentation, or web tooling, please cite it as below."
+title: "2026 E-Commerce & Social Platform Image Specification and WebP/JPEG Compression Benchmark Dataset"
+version: "1.0.0"
+date-released: "2026-12-02"
+license: "CC-BY-4.0"
+url: "https://picready.net/shopify-image-optimizer"
+repository-code: "https://github.com/hongcsd/ecommerce-image-specs-dataset"
+authors:
+  - name: "PicReady Research"
+    website: "https://picready.net"
+keywords:
+  - ecommerce
+  - image-compression
+  - shopify
+  - webp
+  - jpeg
+  - social-media-specs
+  - psnr-benchmark

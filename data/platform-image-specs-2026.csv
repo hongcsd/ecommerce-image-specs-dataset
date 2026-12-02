@@ -1,0 +1,26 @@
+platform,placement,category,recommended_width_px,recommended_height_px,aspect_ratio,min_width_px,min_height_px,max_width_px,max_height_px,max_file_size_mb,target_web_kb,supported_formats,official_doc_url,verified_date
+Shopify,Product Photo (Square),ecommerce,2048,2048,1:1,800,800,4472,4472,20,200,WebP|JPEG|PNG|HEIC,https://help.shopify.com/en/manual/online-store/images/theme-images,2026-12-02
+Shopify,Product Photo (Portrait 4:5),ecommerce,1600,2000,4:5,800,1000,4472,4472,20,200,WebP|JPEG|PNG,https://help.shopify.com/en/manual/online-store/images/theme-images,2026-12-02
+Shopify,Collection Banner,ecommerce,1600,900,16:9,1024,576,4472,4472,20,250,WebP|JPEG|PNG,https://help.shopify.com/en/manual/online-store/images/theme-images,2026-12-02
+Shopify,Homepage Slideshow,ecommerce,2000,800,5:2,1200,480,4472,4472,20,300,WebP|JPEG|PNG,https://help.shopify.com/en/manual/online-store/images/theme-images,2026-12-02
+Shopify,Blog Featured Image,ecommerce,1920,1080,16:9,1200,675,4472,4472,20,200,WebP|JPEG|PNG,https://help.shopify.com/en/manual/online-store/images/theme-images,2026-12-02
+Amazon,Main Product Image (Zoom Ready),ecommerce,2000,2000,1:1,1000,1000,10000,10000,10,300,JPEG|PNG|TIFF|GIF,https://sellercentral.amazon.com/help/hub/reference/external/G1881,2026-12-02
+Amazon,A+ Content Banner,ecommerce,970,600,97:60,970,600,970,600,2,200,JPEG|PNG,https://sellercentral.amazon.com/help/hub/reference/external/G1881,2026-12-02
+Etsy,Listing Photo (4:3 Landscape),ecommerce,2000,1500,4:3,2000,1500,3000,3000,1,250,JPEG|PNG|GIF,https://help.etsy.com/hc/en-us/articles/115015663347-Requirements-and-Best-Practices-for-Images-in-Your-Etsy-Shop,2026-12-02
+Etsy,Shop Banner (Big),ecommerce,3360,840,4:1,1200,300,3360,840,2,300,JPEG|PNG|GIF,https://help.etsy.com/hc/en-us/articles/115015663347-Requirements-and-Best-Practices-for-Images-in-Your-Etsy-Shop,2026-12-02
+eBay,Product Listing Photo,ecommerce,1600,1600,1:1,500,500,9000,9000,12,250,JPEG|PNG|WebP|TIFF,https://www.ebay.com/help/selling/listings/adding-pictures-listings?id=4148,2026-12-02
+WooCommerce,Single Product Image,ecommerce,1200,1200,1:1,800,800,2048,2048,5,180,WebP|JPEG|PNG,https://woocommerce.com/document/image-sizes-theme-developers/,2026-12-02
+Instagram,Feed Portrait Post (4:5),social,1080,1350,4:5,320,400,1440,1800,8,250,JPEG|PNG,https://help.instagram.com/1631821640426723,2026-12-02
+Instagram,Feed Square Post (1:1),social,1080,1080,1:1,320,320,1440,1440,8,200,JPEG|PNG,https://help.instagram.com/1631821640426723,2026-12-02
+Instagram,Stories & Reels Cover (9:16),social,1080,1920,9:16,540,960,1080,1920,8,250,JPEG|PNG,https://help.instagram.com/1631821640426723,2026-12-02
+YouTube,Video Thumbnail (16:9),social,1280,720,16:9,640,360,1920,1080,2,200,JPEG|PNG|GIF,https://support.google.com/youtube/answer/72431,2026-12-02
+YouTube,Channel Banner (TV Safe),social,2560,1440,16:9,2048,1152,2560,1440,6,350,JPEG|PNG,https://support.google.com/youtube/answer/2972003,2026-12-02
+Pinterest,Standard Pin (2:3),social,1000,1500,2:3,600,900,2000,3000,20,250,PNG|JPEG|WebP,https://help.pinterest.com/en/business/article/pinterest-product-specs,2026-12-02
+Pinterest,Square Pin (1:1),social,1000,1000,1:1,600,600,2000,2000,20,200,PNG|JPEG|WebP,https://help.pinterest.com/en/business/article/pinterest-product-specs,2026-12-02
+TikTok,Photo Carousel / Cover (9:16),social,1080,1920,9:16,720,1280,1080,1920,10,250,JPEG|PNG|WebP,https://ads.tiktok.com/help/article/image-ad-specifications,2026-12-02
+X (Twitter),In-Stream Single Image (16:9),social,1600,900,16:9,600,335,4096,4096,5,250,JPEG|PNG|WebP,https://developer.x.com/en/docs/x-for-websites/cards/overview/summary-card-with-large-image,2026-12-02
+LinkedIn,Shared Link / Feed Landscape,social,1200,627,1.91:1,1200,627,4096,4096,5,200,JPEG|PNG,https://www.linkedin.com/help/linkedin/answer/a521928,2026-12-02
+LinkedIn,Company Banner,social,1128,191,5.9:1,1128,191,4096,1024,4,180,JPEG|PNG,https://www.linkedin.com/help/linkedin/answer/a521928,2026-12-02
+Facebook,Shared Link / Open Graph,social,1200,630,1.91:1,600,315,2400,1260,8,200,JPEG|PNG,https://developers.facebook.com/docs/sharing/webmasters/images/,2026-12-02
+Facebook,Square Feed Image,social,1080,1080,1:1,600,600,2048,2048,8,200,JPEG|PNG,https://www.facebook.com/business/help/103816146375741,2026-12-02
+Open Graph,Universal Social Share Card,web,1200,630,1.91:1,600,315,2400,1260,5,180,JPEG|PNG|WebP,https://ogp.me/,2026-12-02

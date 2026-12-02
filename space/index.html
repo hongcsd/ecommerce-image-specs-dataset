@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>2026 E-Commerce & Social Image Spec Checker — PicReady Open Dataset</title>
+  <style>
+    :root { --bg:#faf9f6; --card:#fff; --ink:#1c1917; --muted:#57534e; --line:#e7e5e4; --accent:#c2410c; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: system-ui, -apple-system, sans-serif; background:var(--bg); color:var(--ink); line-height:1.5; }
+    main { max-width:960px; margin:0 auto; padding:28px 20px 48px; }
+    h1 { margin:0 0 8px; font-size:26px; }
+    p.sub { margin:0 0 20px; color:var(--muted); }
+    .bar { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:18px; }
+    input, select { padding:9px 12px; border:1px solid var(--line); border-radius:8px; font-size:14px; background:#fff; }
+    input { flex:1; min-width:220px; }
+    table { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line); border-radius:10px; overflow:hidden; font-size:14px; }
+    th, td { padding:10px 12px; border-bottom:1px solid var(--line); text-align:left; }
+    th { background:#f5f5f4; font-weight:600; }
+    .pill { display:inline-block; padding:2px 8px; border-radius:99px; font-size:12px; background:#ffedd5; color:#9a3412; font-weight:600; }
+    footer { margin-top:20px; font-size:13px; color:var(--muted); }
+    a { color:var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>2026 E-Commerce &amp; Social Image Spec Checker</h1>
+    <p class="sub">Interactive lookup powered by the CC BY 4.0 PicReady Open Dataset. Need to batch resize or compress locally without uploading? Try <a href="https://picready.net/shopify-image-optimizer" target="_blank" rel="noopener">PicReady Shopify Optimizer</a> or <a href="https://picready.net/tools" target="_blank" rel="noopener">all 9 PicReady tools</a>.</p>
+    <div class="bar">
+      <input id="q" type="search" placeholder="Filter by platform or placement (e.g., Shopify, 16:9, Pinterest)..." />
+      <select id="cat">
+        <option value="">All Categories</option>
+        <option value="ecommerce">E-Commerce</option>
+        <option value="social">Social</option>
+        <option value="web">Web</option>
+      </select>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>Platform</th>
+          <th>Placement</th>
+          <th>Recommended</th>
+          <th>Ratio</th>
+          <th>Target Web KB</th>
+          <th>Max MB</th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <footer>Dataset License: CC BY 4.0 · Source &amp; Benchmarks: <a href="https://github.com/hongcsd/ecommerce-image-specs-dataset" target="_blank" rel="noopener">GitHub</a> · Live Tools: <a href="https://picready.net/compress-image" target="_blank" rel="noopener">picready.net</a></footer>
+  </main>
+  <script>
+    const DATA = [
+      ["Shopify","Product Photo (Square)","ecommerce","2048×2048","1:1","≤200 KB","20 MB"],
+      ["Shopify","Product Photo (Portrait 4:5)","ecommerce","1600×2000","4:5","≤200 KB","20 MB"],
+      ["Shopify","Collection Banner","ecommerce","1600×900","16:9","≤250 KB","20 MB"],
+      ["Shopify","Homepage Slideshow","ecommerce","2000×800","5:2","≤300 KB","20 MB"],
+      ["Amazon","Main Product Image (Zoom Ready)","ecommerce","2000×2000","1:1","≤300 KB","10 MB"],
+      ["Etsy","Listing Photo (4:3 Landscape)","ecommerce","2000×1500","4:3","≤250 KB","1 MB"],
+      ["eBay","Product Listing Photo","ecommerce","1600×1600","1:1","≤250 KB","12 MB"],
+      ["WooCommerce","Single Product Image","ecommerce","1200×1200","1:1","≤180 KB","5 MB"],
+      ["Instagram","Feed Portrait Post (4:5)","social","1080×1350","4:5","≤250 KB","8 MB"],
+      ["Instagram","Stories & Reels Cover (9:16)","social","1080×1920","9:16","≤250 KB","8 MB"],
+      ["YouTube","Video Thumbnail (16:9)","social","1280×720","16:9","≤200 KB","2 MB"],
+      ["Pinterest","Standard Pin (2:3)","social","1000×1500","2:3","≤250 KB","20 MB"],
+      ["TikTok","Photo Carousel / Cover (9:16)","social","1080×1920","9:16","≤250 KB","10 MB"],
+      ["X (Twitter)","In-Stream Single Image (16:9)","social","1600×900","16:9","≤250 KB","5 MB"],
+      ["LinkedIn","Shared Link / Feed Landscape","social","1200×627","1.91:1","≤200 KB","5 MB"],
+      ["Facebook","Shared Link / Open Graph","social","1200×630","1.91:1","≤200 KB","8 MB"],
+      ["Open Graph","Universal Social Share Card","web","1200×630","1.91:1","≤180 KB","5 MB"]
+    ];
+    const q = document.getElementById("q");
+    const cat = document.getElementById("cat");
+    const tbody = document.getElementById("rows");
+    function render() {
+      const term = q.value.trim().toLowerCase();
+      const c = cat.value;
+      tbody.innerHTML = DATA.filter(r => (!c || r[2] === c) && (!term || r.join(" ").toLowerCase().includes(term)))
+        .map(r => `<tr><td><strong>${r[0]}</strong></td><td>${r[1]}</td><td>${r[3]}</td><td><span class="pill">${r[4]}</span></td><td>${r[5]}</td><td>${r[6]}</td></tr>`).join("");
+    }
+    q.addEventListener("input", render);
+    cat.addEventListener("change", render);
+    render();
+  </script>
+</body>
+</html>
